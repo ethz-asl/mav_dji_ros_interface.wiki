@@ -26,8 +26,6 @@ $ROS_NAMESPACE=yourMavName rosrun keyboard keyboard
 
 5. Open ``rviz`` and add a ``visualization_msgs/MarkerArray`` topic with the name ``/yourMavName/waypoint_navigator_polynomial_markers``. Please check that your set-up matches the screenshot below.
 
-(ADD A SCREENSHOT HERE)
-
 6. Call ``yourMavName/visualize_path`` by choosing this service from the drop-down menu in Service Caller and clicking the ``Call`` button (top-right). You should be able to see the planned path in ``rviz``.
 
 7. Turn on the motor in 'A' mode.
