@@ -17,7 +17,8 @@ To perform your own sensor calibration, record three topics (fish-eye image, ZR3
 <p align="center"><img src="http://i.imgur.com/SIyQauo.png" width="400" /></p>
 
 The final results are stored in the ``calibrationResults`` folder: ``msf_parameters_falcon2_realsense-2017-05-11-18-42-09.yaml``, ``rovio_cam2.yaml`` and ``rovio_test.info``. Open ROVIO-related files and change ``cam2`` into ``cam0`` (file name as well).
-Now, you can copy these files where desired and reference them in the launch file ``~/indigo_catkin_ws/src/dji_onboard_sdk_ros/dji_sdk/asl_launch/Onboard_exp_with_zr300_rw_indoor_falcon2.launch``.
+Now, you can copy these files where desired and reference them in the launch file ***(TODO: update this, @inkyusa)**``~/indigo_catkin_ws/src/mav_dji_ros_interface/dji_sdk/asl_launch/Onboard_exp_with_zr300_rw_indoor_falcon2.launch``.
+
 
 ### How can I validate if the calibration procedure is correct?
 This is a very good question.
