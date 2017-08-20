@@ -19,7 +19,7 @@ You can open the [node_manager](http://wiki.ros.org/node_manager_fkie) to check 
 
 <p align="center"><img src="http://i.imgur.com/i3f8NyQ.png" width="800" /></p>
 
-3. We provide an MSF configuration file describing measurement noise, measurement delay, and sensor extrinsic configurations (e.g., the transformation between the autopilot IMU and the VI-sensor). This file can be found in ``dji_onboard_sdk_ros/dji_sdk/resources/msf_parameters_vision_realsense-2017-02-26.yaml``. Re-calibration is not necessary as long as sensor configurations remain the same. If you perform your own MSF calibration, please follow the instructions from [Kalibr](https://github.com/ethz-asl/kalibr).
+3. We provide an MSF configuration file describing measurement noise, measurement delay, and sensor extrinsic configurations (e.g., the transformation between the autopilot IMU and the VI-sensor). This file can be found in ``dji_onboard_sdk_ros/dji_sdk/resources/msf_parameters_vision_realsense-2017-02-26.yaml``. Re-calibration is not necessary as long as sensor configurations remain the same. If you perform your own MSF calibration, please follow the instructions from [Kalibr](https://github.com/ethz-asl/kalibr). **TODO:Update this.**
 
 MSF can then be initialized by call ROS service with the following command.
 Open a terminal on a ground computer.
