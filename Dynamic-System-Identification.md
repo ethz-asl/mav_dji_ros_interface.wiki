@@ -1,6 +1,6 @@
 This page describes how to identify the underlying the dynamics of the MAV (i.e., roll, pitch, yaw rate, vertical velocity) by using _only on-board sensor measurements_ (no motion capture device). To complete this section, you need:
 
-* Logitec F710 Gamepad ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 20)
+* Logitec F710 Gamepad ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 20)
 
 The table below summarizes the inputs and outputs that we need to measure and the transfer functions that we want to identify:
 
@@ -224,4 +224,4 @@ As example, you can find two files for our test platform, falcon2, at:
 In our case, this is 2895.3g.
 
 ### Congratulations! You have performed full dynamic system identification for your MAV.
-⇒ You can now move on to performing a [step response](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/First-Autonomous-Flight%3A-Hover-and-Step-Response) in your first autonomous flight.
+⇒ You can now move on to performing a [step response](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/First-Autonomous-Flight%3A-Hover-and-Step-Response) in your first autonomous flight.
