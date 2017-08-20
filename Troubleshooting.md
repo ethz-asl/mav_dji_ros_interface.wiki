@@ -43,7 +43,7 @@ CMake Error at /home/falcon2/indigo_catkin_ws/devel/share/catkin_simple/cmake/ca
   "librealsense", but CMake did not find one.
 ```
 
-**Possible workaround**: You may have forgotten to run ``sudo make install`` when [installing this package](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Additional-Packages).
+**Possible workaround**: You may have forgotten to run ``sudo make install`` when [installing this package](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Additional-Packages).
 
 3. **Problem**: When building ``rovio`` package:
 
@@ -68,7 +68,7 @@ Testing zero velocity update
 log file: /home/falcon2/.ros/log/d97fefe4-33dd-11e7-a038-3413e84bc04e/realsense_zr300-2*.log
 ```
 
-**Possible workaround**: It seems that you haven't applied udev rules for the ZR300. Please follow the instructions [here](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Additional-Packages).
+**Possible workaround**: It seems that you haven't applied udev rules for the ZR300. Please follow the instructions [here](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Additional-Packages).
 
 5. **Problem**: It seems that the joypad commands don't reach the autopilot since there are no vibrations heard from the motors, despite changing roll/pitch/thrust commands.
 
