@@ -13,13 +13,16 @@ This repository contains a modified version of [DJI Onboard ROS SDK](https://git
 
 
 Notably, our framework interfaces with software packages developed by the Autonomous Systems Lab of ETH Zurich, such as:
-* [MAV Model Predictive Controller](https://github.com/ethz-asl/mav_control_rw/tree/devel/dji_m100_linear)
+* [MAV Model Predictive Controller](https://github.com/ethz-asl/mav_control_rw/tree/m100_nmpc)
 * [Multi-Sensor Fusion framework](https://github.com/ethz-asl/ethzasl_msf)
+* [MAV Trajectory Generation](https://github.com/ethz-asl/mav_trajectory_generation)
+* [Rovio](https://github.com/ethz-asl/rovio)
 
-A description of our system using these elements, can be found [here](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/System-Overview).
+A description of our system using these elements, can be found [here](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/System-Overview).
 
 **Contributors/Maintainer of this repo**: 
 - Inkyu Sa (inkyu.sa@mavt.ethz.ch)
+- Mina Kamel (fmina@ethz.ch)
 - Marija Popovic (marija.popovic@mavt.ethz.ch)
 - Raghav Khanna (raghav.khanna@mavt.ethz.ch)  
 **Affiliation**: Autonomous Systems Lab, ETH Zurich
