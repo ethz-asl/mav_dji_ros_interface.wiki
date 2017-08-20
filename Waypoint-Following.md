@@ -1,4 +1,4 @@
-In this flight, we will command the MAV to fly a smooth trajectory given a set of waypoints in SE3 space. It differs to the [step response](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/First-Autonomous-Flight%3A-Hover-and-Step-Response) flight in that finer goal poses are transmitted to the MAV; implying that we can expect lower accuracy of tracking error between the reference and the state.
+In this flight, we will command the MAV to fly a smooth trajectory given a set of waypoints in SE3 space. It differs to the [step response](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/First-Autonomous-Flight%3A-Hover-and-Step-Response) flight in that finer goal poses are transmitted to the MAV; implying that we can expect lower accuracy of tracking error between the reference and the state.
 
 For this flight, please follow the procedures below.
 
@@ -46,4 +46,4 @@ alt="Demonstration video" width="600" border="10"/></a></p>
 
 ### Congratulations! You have just finished building your own visual-inertial odometry-aided MAV! ☺
 #### Please keep in mind that the platform is dangerous and requires a certain level of safety regulation. Enjoy the flights and be safe!
-⇒ Any problems? Have a look at our [Troubleshooting](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Troubleshooting) page.
+⇒ Any problems? Have a look at our [Troubleshooting](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Troubleshooting) page.
