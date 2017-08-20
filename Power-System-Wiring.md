@@ -1,11 +1,11 @@
 This page describes how to create the power wiring. To complete this section, you need:
 
-* Power regulator for NUC ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 13)
-* Power case ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 21)
-* NUC DC power connector ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 22)
-* XT30 power connector ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 23)
-* Screws for power box mounting ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 24)
-* Screws for power box top lid mounting ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 25)
+* Power regulator for NUC ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 13)
+* Power case ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 21)
+* NUC DC power connector ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 22)
+* XT30 power connector ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 23)
+* Screws for power box mounting ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 24)
+* Screws for power box top lid mounting ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 25)
 ## Step
 1. In order to power up the NUC computer, 12V with 3A (around 36W) are needed as benchmarked [here](http://www.anandtech.com/show/10121/intel-nuc6i5syk-skylake-ucff-pc-review/6). We use the XT30 power connector to get 25V (~up to 10A) battery power.
 
@@ -19,11 +19,11 @@ The assembled power module after some soldering and insulation is shown below:
 
 <p align="center"><img src="http://i.imgur.com/0HEKr7B.png" width="400" /></p>
 
-After that, connect the TX30 to the port on the drone labelled as [1] in the figure below. **Check whether the DC plug is outputting 12V** using a multimeter (this is important, otherwise your NUC may be damaged!).
+After that, connect the TX30 to the port on the drone labeled as [1] in the figure below. **Check whether the DC plug is outputting 12V** using a multimeter (this is important, otherwise your NUC may be damaged!).
 
 <p align="center"><img src="http://i.imgur.com/BjH17H0.png" width="400" /></p>
 
-2. You can print the 3-D models below for the power case ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 21). There are three parts: power box, bottom fix, and top lid.
+2. You can print the 3-D models below for the power case ([Parts List](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List), ID 21). There are three parts: power box, bottom fix, and top lid.
 
 <p align="center"><img src="http://i.imgur.com/xDYFqQB.png" width="400" /></p>
 
@@ -47,4 +47,4 @@ Finally, mount the top lid using four M2.5 screws.
 
 If you have flying issues, such as drifting or signal compass errors, try to fix them through an IMU calibration procedure ([DJI guide](http://fromwhereidrone.com/dji-go-app-step-step-guide-every-menu-button/), [calibration tips](https://forum.dji.com/thread-75438-1-1.html)).
 
-Once you are satisfied with the settings and performance, please proceed to setting up the [software packages](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Ubuntu-and-ROS).
+Once you are satisfied with the settings and performance, please proceed to setup the [software packages](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Ubuntu-and-ROS).
