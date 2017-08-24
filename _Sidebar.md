@@ -43,6 +43,8 @@
 
 [[Waypoint Following]]
 
+[[GPS integration to Rovio]]
+
 # Check Points
 [[Check Points Before Flight]]
 
