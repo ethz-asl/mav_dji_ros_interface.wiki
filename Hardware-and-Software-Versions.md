@@ -29,8 +29,8 @@ The following is an example of cloning the same commit version given $REPO_RUL, 
 ```
 * Librealsense
     * git repo: https://github.com/IntelRealSense/librealsense
-    * branch: **TODO(Inkyu)**
-    * SHA: **TODO(Inkyu)**
+    * branch: master
+    * SHA: 6626123bf36ff4e6399081a6972d547ef6498bef
 
 * Robust Visual Inertial Odometry 
     * git repo: https://github.com/ethz-asl/rovio
@@ -63,9 +63,4 @@ The following is an example of cloning the same commit version given $REPO_RUL, 
     * branch: feature/buffer_images_with_imu
     * SHA: 4dd9950163d6e75149fe593fc8bde9b3cd124638
 
-* MAV Tools (Private)
-    * git repo: https://github.com/ethz-asl/mav_tools
-    * branch: feature/raven
-    * SHA: eee6a656492ee31c177a473caa0e972e410498b3
-
-Note that there are a few private repos (Realsense ROS and MAV Tools) and we are now working on this to release only necessary portions of these private repos. Please stay tuned.
+Note that there are a few private repo (Realsense ROS) and we are now working on this to release only necessary portions of these private repos.
