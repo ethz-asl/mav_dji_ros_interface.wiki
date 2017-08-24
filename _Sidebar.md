@@ -4,7 +4,7 @@
 
 [[System Overview]]
 
-[[Hardware and Software Verions]]
+[[Hardware and Software Versions]]
 
 [[Visual-inertial Sensor]]
 
