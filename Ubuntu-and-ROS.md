@@ -57,7 +57,7 @@ $git reset --hard 4105dd54aef490fa4a12fe7d1d0fbb74a3bc3b43
 $cd ..
 
 $cd src
-$git clone https://github.com/ethz-asl/rovio -b fix/MalfunctioningPoseUpdate
+$git clone --recursive https://github.com/ethz-asl/rovio -b fix/MalfunctioningPoseUpdate
 $cd rovio
 $git reset --hard 230ae42c89014c911b88d0510b7334db2ee7ad65
 $cd ..
