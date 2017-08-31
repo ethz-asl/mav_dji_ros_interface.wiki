@@ -46,9 +46,9 @@ $catkin config --merge-devel
 $catkin build
 ```
 3. Install our ROS infrastructure:
-This section presents installation of our ROS packages. Although it is possible to use submodules to avoid manual versioning, we want to retain the ROS environment structure such that all packages are located under 'src' folder, not under one package folder.
+This section presents installation of our ROS packages with the exact [software versions](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Hardware-and-Software-Versions). Although it is possible to use git's submodule to avoid manual versioning, we want to retain the ROS environment structure such that all packages are located under 'src' folder, not under a package folder [TODO: consider to use rosinstall].
 
-[Software versions](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Hardware-and-Software-Versions)
+
 ```
 $cd src
 $git clone https://github.com/ethz-asl/mav_dji_ros_interface
