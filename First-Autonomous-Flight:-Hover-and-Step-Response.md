@@ -15,14 +15,16 @@ rosservice call /yourMavName/pose_sensor_rovio/pose_sensor/initialize_msf_scale 
 > **Checkpoint**: The ``world`` and ``state`` tfs from ``rviz`` should be aligned (x-axis pointing forward, y-axis pointing left). This could not be the case due to several reasons, such as inaccurate calibration. If only the yaw (heading) angle is offset, try to change it using the python script ``~/indigo_catkin_ws/src/rovio/src/init_rovio_enu.py``.
 
 2. Check the gear switch is down (serial-off, see the picture below).
- 
+<p align="center"><img src="http://drive.google.com/uc?export=view&id=0B-0CTsFowMRVMnR5Vk5YSVNmc0E" width="300" /></p>
+
 3. Switch to 'F' mode.
 
 4. Turn on the motor
 
 5. Push the gear switch up (serial-on, see the picture below).
+<p align="center"><img src="http://drive.google.com/uc?export=view&id=0B-0CTsFowMRVNnY4YlFqRFVfQnM" width="300" /></p>
 
-6. Now all modules are up and running in position control mode (i.e., you send position commands via the transmitter not attitude commands). Slowly increase a desired z position.
+6. Now all modules are up and running in position control mode (i.e., you send position commands via the transmitter not attitude commands). Slowly increase desired z position.
 
 7. Send a goal pose message using ``rqt`` (``rqt`` can be opened by just typing ``rqt`` in a terminal). The figure below shows how to add a message publisher and the command mode. For the first test, please set x=0, y=0, z=1 for position and x=0, y=0, z=0, w=1 for orientation.
 
