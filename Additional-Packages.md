@@ -21,7 +21,7 @@ The rviz visualization tool shows the estimated state as shown:
 
 <p align="center"><img src="http://i.imgur.com/yWp9XCL.png" width="800" /></p>
 
-Calibration instructions for ROVIO can be found on this page.
+Calibration instructions for ROVIO can be found on this [page](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Sensor-Calibration).
 
 ### node_manager (recommended)
 
