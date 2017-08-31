@@ -31,10 +31,15 @@ The following is an example of cloning the same commit version given $REPO_RUL, 
     $git clone $REPO_URL -b $BRANCH_NAME
     $git reset --hard $SHA
 ```
-* Librealsense
-    * git repo: https://github.com/IntelRealSense/librealsense
-    * branch: master
-    * SHA: 6626123bf36ff4e6399081a6972d547ef6498bef
+You can check the $SHA and the difference introduced in each commit by issuing command
+```shell
+    $git log -p -2
+```
+
+~~* Librealsense~~
+    ~~* git repo: https://github.com/IntelRealSense/librealsense~~
+    ~~* branch: master~~
+    ~~* SHA: 6626123bf36ff4e6399081a6972d547ef6498bef~~
 
 * Robust Visual Inertial Odometry 
     * git repo: https://github.com/ethz-asl/rovio
@@ -49,8 +54,8 @@ The following is an example of cloning the same commit version given $REPO_RUL, 
 
 * MAV DJI ROS interface
     * git repo: https://github.com/ethz-asl/mav_dji_ros_interface
-    * branch: fix/serial_bug
-    * SHA: b2bf7a2453f666a1c4ecd7fc68418f29f6b60030
+    * branch: master
+    * SHA: 4105dd54aef490fa4a12fe7d1d0fbb74a3bc3b43
 
 * MAV Trajectory generation
     * git repo: https://github.com/ethz-asl/mav_trajectory_generation
@@ -61,6 +66,7 @@ The following is an example of cloning the same commit version given $REPO_RUL, 
     * git repo: https://github.com/ethz-asl/mav_control_rw
     * branch: master
     * SHA: 2c4a0547f760dfb806d0b607d1ef088d31f5340f
+
 * Cuckoo Time translator
     * git repo: https://github.com/ethz-asl/cuckoo_time_translator
     * branch: master
