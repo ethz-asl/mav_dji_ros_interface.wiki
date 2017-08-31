@@ -70,6 +70,7 @@ The following is an example of cloning the same commit version given $REPO_RUL, 
     * git repo: https://github.com/ethz-asl/realsense
     * branch: fix_image_drops
     * SHA: daea534c4f161f0674783924c0a8e347b863b019
-    * Note that this is a ROS wrapper that calls librealsense APIs. You need to install librealsense with > sudo apt-get install ros-indigo-librealsense (Version: 1.12.1-1trusty-20170329-171250-0700).
+    * Note that this is a ROS wrapper that calls librealsense APIs. You need to install librealsense (Version: 1.12.1-1trusty-20170329-171250-0700) with 
+    * ```$sudo apt-get install ros-indigo-librealsense```
 
 
