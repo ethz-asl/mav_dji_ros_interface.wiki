@@ -110,13 +110,17 @@ alt="System diagram" width="900" /></p>
 
 9. **Problem**: One of the following error message while running realsense driver:
 
-```[ERROR] [1504121503.793784565]: /raven/camera/driver - Error calling rs_get_device_info ( device:0x26efd98, info:ADAPTER_BOARD_FIRMWARE_VERSION ): 
+```
+[ERROR] [1504121503.793784565]: /raven/camera/driver - Error calling rs_get_device_info ( device:0x26efd98, info:ADAPTER_BOARD_FIRMWARE_VERSION ): 
 selected camera info is not supported for this camera! 
-[FATAL] [1504121503.958103430]: Failed to load nodelet '/raven/camera/driver` of type `realsense_camera/ZR300Nodelet` to manager `nodelet_manager' ```
+[FATAL] [1504121503.958103430]: Failed to load nodelet '/raven/camera/driver` of type `realsense_camera/ZR300Nodelet` to manager `nodelet_manager'
+```
 
-``` [FATAL] [1504123423.092960431]: Failed to load nodelet '/raven/driver` of type `realsense_camera/ZR300Nodelet` to manager `nodelet_manager'
+``` 
+[FATAL] [1504123423.092960431]: Failed to load nodelet '/raven/driver` of type `realsense_camera/ZR300Nodelet` to manager `nodelet_manager'
 [raven/nodelet_manager-4] process has died [pid 2273, exit code -11, cmd /opt/ros/indigo/lib/nodelet/nodelet manager __name:=nodelet_manager __log:=/home/falcon2/.ros/log/51f05e98-8dbe-11e7-93c7-3413e84bc04e/raven-nodelet_manager-4.log].
-log file: /home/falcon2/.ros/log/51f05e98-8dbe-11e7-93c7-3413e84bc04e/raven-nodelet_manager-4*.log ```
+log file: /home/falcon2/.ros/log/51f05e98-8dbe-11e7-93c7-3413e84bc04e/raven-nodelet_manager-4*.log
+```
 
 **Possible workaround**: It seems lack of proper deconstructing routines that free resources. **Unplug and plug back** again may resolve this issue. We are investigating this issue now but don't know whether this is caused by librealsense, realsense ROS wrapper, or our modifications.
 
