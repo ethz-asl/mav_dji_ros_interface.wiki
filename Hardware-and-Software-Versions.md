@@ -19,6 +19,10 @@ Source from [here](https://github.com/IntelRealSense/realsense_samples_ros/relea
 
 ## Software
 * Ubuntu 14.04
+     * Codename: trusty
+     * Ubuntu 14.04.5 LTS
+     * Kernel: 4.4.0-31-generic #50~14.04.1-Ubuntu
+     * Architecture: x86_64
 * ROS Indigo
 It is recommended to clone the exact same version of software packages that we used for all experiments for the first time (for verification reasons).
 The following is an example of cloning the same commit version given $REPO_RUL, $BRANCH_NAME, and $SHA.
@@ -57,10 +61,15 @@ The following is an example of cloning the same commit version given $REPO_RUL, 
     * git repo: https://github.com/ethz-asl/mav_control_rw
     * branch: master
     * SHA: 2c4a0547f760dfb806d0b607d1ef088d31f5340f
+* Cuckoo Time translator
+    * git repo: https://github.com/ethz-asl/cuckoo_time_translator
+    * branch: master
+    * SHA: 6ca773ee40270d3b999d3197abc750bfb23cdb7a
 
-* Realsense ROS (Private)
-    * git repo: https://github.com/ethz-asl/realsense_ros
-    * branch: feature/buffer_images_with_imu
-    * SHA: 4dd9950163d6e75149fe593fc8bde9b3cd124638
+* Realsense ROS Wrapper 
+    * git repo: https://github.com/ethz-asl/realsense
+    * branch: fix_image_drops
+    * SHA: daea534c4f161f0674783924c0a8e347b863b019
+    * Note that this is a ROS wrapper that calls librealsense APIs. You need to install librealsense with > sudo apt-get install ros-indigo-librealsense (Version: 1.12.1-1trusty-20170329-171250-0700).
 
-Note that there are a few private repo (Realsense ROS) and we are now working on this to release only necessary portions of these private repos.
+
