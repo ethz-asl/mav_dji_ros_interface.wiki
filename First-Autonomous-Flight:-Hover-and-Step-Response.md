@@ -3,24 +3,26 @@ For your first autonomous flight, please follow the procedures exactly as descri
 1. ssh to your on-board NUC computer and run the launch file:
 
 ``
-$roslaunch dji_sdk Onboard_exp_with_zr300_rw_indoor_falcon2.launch
+$roslaunch dji_interface raven_indoor_rovio_nMPC_trj_realsense.launch
 ``
 
-2. Initialize MSF using ``rqt_copter``.
+2. Initialize MSF by firing command
+```
+rosservice call /yourMavName/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0
+```
+
 
 > **Checkpoint**: The ``world`` and ``state`` tfs from ``rviz`` should be aligned (x-axis pointing forward, y-axis pointing left). This could not be the case due to several reasons, such as inaccurate calibration. If only the yaw (heading) angle is offset, try to change it using the python script ``~/indigo_catkin_ws/src/rovio/src/init_rovio_enu.py``.
 
-3. Run the ``keyboard`` interface node on your ground station computer:
+2. Check the gear switch is down (serial-off, see the picture below).
+ 
+3. Switch to 'F' mode.
 
-``
-$ROS_NAMESPACE=yourMavName rosrun keyboard keyboard
-``
+4. Turn on the motor
 
-4. Turn on the motor in 'A' mode.
+5. Push the gear switch up (serial-on, see the picture below).
 
-5. Switch to 'F' mode.
-
-6. Activate the keyboard input window and type 'b'.
+6. Now all modules are up and running in position control mode (i.e., you send position commands via the transmitter not attitude commands). Slowly increase a desired z position.
 
 7. Send a goal pose message using ``rqt`` (``rqt`` can be opened by just typing ``rqt`` in a terminal). The figure below shows how to add a message publisher and the command mode. For the first test, please set x=0, y=0, z=1 for position and x=0, y=0, z=0, w=1 for orientation.
 
