@@ -122,6 +122,6 @@ selected camera info is not supported for this camera!
 log file: /home/falcon2/.ros/log/51f05e98-8dbe-11e7-93c7-3413e84bc04e/raven-nodelet_manager-4*.log
 ```
 
-**Possible workaround**: It seems lack of proper deconstructing routines that free resources. **Unplug and plug back** again may resolve this issue. We are investigating this issue now but don't know whether this is caused by librealsense, realsense ROS wrapper, or our modifications.
+**Possible workaround**: It seems lack of proper deconstructing routines that free resources. **Unplug and plug back** may resolve this issue. We are investigating this issue now but don't know whether this is caused by librealsense, realsense ROS wrapper, or our modifications.
 
 
