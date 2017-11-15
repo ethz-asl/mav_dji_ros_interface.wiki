@@ -45,6 +45,8 @@
 
 [[GPS integration to Rovio]]
 
+[[NVIDIA Jetson TX2 integration]]
+
 # Check Points
 [[Check Points Before Flight]]
 
