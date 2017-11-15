@@ -1,0 +1,11 @@
+# Hardware integration (will be updated)
+![Tx2 housing parts](http://drive.google.com/uc?export=view&id=1cu-BM8nL-KhDgBD-WaKJ-poyTP_1b7IP)
+![Bottom threaded inserts](http://drive.google.com/uc?export=view&id=10xzWFO08Ovj06MvYwfWQ1LjKCjjvIo8U)
+![Plastic supports for Tx2](http://drive.google.com/uc?export=view&id=1Wn0lvmAgcfKX2ul2oWyb9eBTesYJsrkD)
+![WiFi antenna sockets mount](http://drive.google.com/uc?export=view&id=1K_MucOqwPk6XK9Vzi9HmklCgzOmdDbcV)
+![Zoom in view](http://drive.google.com/uc?export=view&id=1EF3epbElvbEMOgVpTCBRV3T-EKc7A9WU)
+![Tx2 antenna terminal mount](https://drive.google.com/open?id=1Mj4RTqNbBMbWlPT5K839u8sHV3fwelTt)
+![Mounting on M100](http://drive.google.com/uc?export=view&id=1iq2x0XXpVjhWo4HtjuMmO4erk77MF6ht)
+![Tx2 power consumption](http://drive.google.com/uc?export=view&id=1ADvzgBY3l2ZwJnPDWFbEJX-taD2DF3Ix)
+
+# Software integration via ROS (wired-Ethernet)
