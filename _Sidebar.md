@@ -35,7 +35,9 @@
 
 [[MPC with MSF and ROVIO]]
 
-[[Dynamic System Identification]]
+[[Dynamic System Identification (via VirtualRC)]]
+
+[[Dynamic System Identification (via attitudeThrust)]]
 
 [[Time Synchronization]]
 
