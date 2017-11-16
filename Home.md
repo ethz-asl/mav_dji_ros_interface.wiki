@@ -23,7 +23,7 @@ Use the sidebar on the right to navigate through the Wiki.
 ## Publications
 
 If our work helps your works in an academic/research context, please cite the following publication(s):
-* I. Sa, M. Kamel, R. Khanna, M. Popovic, J. Nieto and R. Siegwart, **"Dynamic System Identification, and Control for a cost-effective open-source VTOL MAV"**, 2017. ([PDF](https://arxiv.org/abs/1701.08623))
+* I. Sa, M. Kamel, R. Khanna, M. Popovic, J. Nieto and R. Siegwart, **"Dynamic System Identification, and Control for a cost-effective open-source VTOL MAV"**, 2017, Field of Service Robotics. ([PDF](https://arxiv.org/abs/1701.08623))
 
 ```bibtex
 @ARTICLE{2017M100Ctrl,
@@ -38,7 +38,7 @@ If our work helps your works in an academic/research context, please cite the fo
 }
 ```
 
-* I. Sa, M. Kamel, M. Burri, M. Bloesch, R. Khanna, M. Popovic, J. Nieto, and R. Siegwart, **"Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone"**, 2017. ([PDF](https://arxiv.org/abs/1708.06652))
+* I. Sa, M. Kamel, M. Burri, M. Bloesch, R. Khanna, M. Popovic, J. Nieto, and R. Siegwart, **"Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone"**, 2017, IEEE Robotics & Automation Magazine. ([PDF](https://arxiv.org/abs/1708.06652))
 ```bibtex
 @article{sa2017build,
   title={Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone},
