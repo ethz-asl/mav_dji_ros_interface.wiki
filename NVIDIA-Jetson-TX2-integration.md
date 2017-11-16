@@ -5,7 +5,7 @@ The part ID below counts from [part lists](https://github.com/ethz-asl/mav_dji_r
 | ID        | Name                          | Qty  | Description           | Where to buy  | Price (USD/item) |
 | --------- |:------------------------------| ----:|:----------------------| :-----| -----:|
 | 26         | NVIDIA Jetson Tx2 module       |    1 | Tx2<sup>1</sup> | [webpage](http://www.siliconhighwaydirect.co.uk/product-p/900-83310-0001-000.htm) | 533.32 |
-| 27         | Orbitty Carrier Board       |    1 | Pareparal extention (1 USB 3.0 port) <sup>1</sup> | [webpage](http://www.siliconhighwaydirect.co.uk/product-p/asg003.htm) | 185.64 |
+| 27         | Orbitty Carrier Board       |    1 |Extention board(1 USB 3.0 port) <sup>1</sup> | [webpage](http://www.siliconhighwaydirect.co.uk/product-p/asg003.htm) | 185.64 |
 | 28         | Active heatsink       |    1 | Heatsink with a fan <sup>1</sup> | [webpage](http://www.siliconhighwaydirect.co.uk/Cooler-Master-DCV-01672-N2-GP-p/dcv-01672-n2-gp.htm) | 27.46 |
 | 29         | 64B MicroSD       |    1 | Class 10, 80MB/s, for external storage  | [webpage](goo.gl/3Eiczz) | 22.99 |
 | 30         | Tx2 housing case      |    1 | Description  | [webpage](add link here??) | -- |
