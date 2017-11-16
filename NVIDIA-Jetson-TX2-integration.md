@@ -28,3 +28,6 @@ The part ID below counts from [part lists](https://github.com/ethz-asl/mav_dji_r
 ![Tx2 power consumption](http://drive.google.com/uc?export=view&id=1ADvzgBY3l2ZwJnPDWFbEJX-taD2DF3Ix)
 
 # Software integration via ROS (wired-Ethernet)
+
+# Acknowledgement
+We would like to thank Jaeyoung-Lim from ETH-ASL in providing 3D cad models of NVIDIA Jetson2 housing.
