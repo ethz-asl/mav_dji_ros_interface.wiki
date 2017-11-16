@@ -9,11 +9,11 @@ The part ID below counts from [part lists](https://github.com/ethz-asl/mav_dji_r
 | 28         | Active heatsink       |    1 | Heatsink with a fan <sup>1</sup> | [webpage](http://www.siliconhighwaydirect.co.uk/Cooler-Master-DCV-01672-N2-GP-p/dcv-01672-n2-gp.htm) | 27.46 |
 | 29         | 64B MicroSD       |    1 | Class 10, 80MB/s, for external storage  | [webpage](goo.gl/3Eiczz) | 22.99 |
 | 30         | Tx2 housing case      |    1 | Description  | [webpage](add link here??) | -- |
-| 31         | Plastic supporter       |    4 | Description (size??)  | [webpage](add link here) | xx |
-| 32         | Threaded inserts       |    4 | Description (size??)  | [webpage](add link here) | xx |
+| 31         | Plastic supporter       |    4 | M3 X 10 Hex Spacer  | [webpage](add link here) | xx |
+| 32         | Threaded inserts       |    2 | M3 X 3 Knurl Nuts  | [webpage](add link here) | xx |
 | 33         | WiFi antenna socket       |    2 | RP-SMA to UFL WiFi cable  | [webpage](https://goo.gl/29mCii) | 6.67 |
-| 34         | Screws       |    4 | To fasten Tx2 with the housing Description (size??) | [webpage](add link here) | xx |
-| 35         | Screws       |    2 | To mount the housing on the drone (size??) | [webpage](add link here) | xx |
+| 34         | Screws       |    4 | M3 X 6 | [webpage](add link here) | xx |
+| 35         | Screws       |    2 | M3 X 6 | [webpage](add link here) | xx |
 
 <sup>1</sup> Note that the price excludes VAT that varies depending on countries.
 
