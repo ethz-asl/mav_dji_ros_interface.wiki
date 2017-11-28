@@ -8,7 +8,7 @@ The part ID below counts from [part lists](https://github.com/ethz-asl/mav_dji_r
 | 27         | Orbitty Carrier Board       |    1 |Extention board(1 USB 3.0 port) <sup>1</sup> | [webpage](http://www.siliconhighwaydirect.co.uk/product-p/asg003.htm) | 185.64 |
 | 28         | Active heatsink       |    1 | Heatsink with a fan <sup>1</sup> | [webpage](http://www.siliconhighwaydirect.co.uk/Cooler-Master-DCV-01672-N2-GP-p/dcv-01672-n2-gp.htm) | 27.46 |
 | 29         | 64B MicroSD       |    1 | Class 10, 80MB/s, for external storage  | [webpage](goo.gl/3Eiczz) | 22.99 |
-| 30         | Tx2 housing case      |    1 | 3D printable using PLA  | [.STL](http://a360.co/2AiARZb) | -- |
+| 30         | Tx2 housing case      |    1 | 3D printable using PLA(2 parts)  | [.STL1](http://a360.co/2AiARZb)[.STL2](http://a360.co/2zxGilM) | -- |
 | 31         | Plastic supporter       |    4 | Hex Spacer M3 X 10 | [webpage](add link here) | xx |
 | 32         | Threaded inserts       |    2 | M3 X 3 Knurl Nuts  | [webpage](https://www.aliexpress.com/item/100pcs-lot-M3-L-D-4-Through-hole-brass-insert-nut-knurled-nuts-for-injection-moulding/32806163767.html?spm=2114.search0302.3.1.thYc3s&ws_ab_test=searchweb0_0,searchweb201602_0_10073_10152_10151_10557_10539_10055_10154_10594_10134_10596_10177_10056_10155_10059_10312_10314_10534_10313_10533_10060_10084_100031_10083_10107_10307_10341_10065_10142_10340_10068_10343_10541_10342_10562_10345_10103_10102_10344,searchweb201603_0,ppcSwitch_0&algo_pvid=3d079e3a-07c2-48a7-807f-f3d4d800eaf3&algo_expid=3d079e3a-07c2-48a7-807f-f3d4d800eaf3-0) | xx |
 | 33         | WiFi antenna socket       |    2 | RP-SMA to UFL WiFi cable  | [webpage](https://goo.gl/29mCii) | 6.67 |
