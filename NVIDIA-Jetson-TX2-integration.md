@@ -34,6 +34,25 @@ Use the 3D printed fastener to fix the Jetson assembly to the quadrotor
 ![Tx2 power consumption](http://drive.google.com/uc?export=view&id=1ADvzgBY3l2ZwJnPDWFbEJX-taD2DF3Ix)
 
 # Software integration via ROS (wired-Ethernet)
+This tutorial records the basic way to setup the multi-device ROS network, which allows you to control all nodes with the node-manager from the host laptop.
+![](http://drive.google.com/uc?export=view&id=1Ozy9qJEN3KhAxdxavX18g7oygWaC5YlJ)
+As shown in the above figure, the network should be configured:
+* there is a router (e.g. router in the Vicon room) sharing wifi/ethernet with the whole
+system;
+* the host laptop (Device (1)) is connected via wifi or ethernet cable;
+* the UP board (Device (2)) is connected via wifi, which is based on its network interface
+wlan0;
+* the Jetson TX2 board (Device (3)) is connected to the UP board (2)'s eth0 interface via
+Ethernet cable (LAN);
+
+To use the node-manager on the host laptop (1) controlling all nodes from all the three
+devices, full access to bi-directional connection between each two devices is required. Since
+the LAN network and the Router's network are in separated domains, a bi-directional gateway
+should be setup on the UP board (2). More exactly, it's the bi-directional connection between
+the two interfaces eth0 and wlan0. And for a stable network configuration, the whole network
+is configured with static IPs.
+
+#
 
 # Acknowledgement
 We would like to thank Jaeyoung-Lim from ETH-ASL in providing 3D cad models of NVIDIA Jetson2 housing.
