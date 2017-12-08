@@ -1,13 +1,10 @@
 In this page, we can find information on
 
-* [parts list](#parts-list)
+* [Parts list](#parts-list)
 
-* [hardware integration](#hardware-integration)
+* [Hardware Integration](#hardware-integration)
 
 * [Multi-device network setup](#multi-device-network-setup)
-
-* [hardware integration](#hardware-integration)
-
 
 
 # Parts list
