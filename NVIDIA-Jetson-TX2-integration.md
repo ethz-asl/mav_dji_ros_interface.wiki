@@ -6,6 +6,7 @@ In this page, we can find information on
 
 * [Multi-device network setup](#multi-device-network-setup)
 
+We hope our framework helps you and please consider to [cite us](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Introduction#publications) in your work!
 
 # Parts list
 This page documents the parts required to integrate NVIDIA Jetson Tx2 on the VI-drone.
