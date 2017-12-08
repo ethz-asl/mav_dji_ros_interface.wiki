@@ -166,7 +166,7 @@ $ route -n
 ```
 ![](http://drive.google.com/uc?export=view&id=1WEx8wFfP85n2p2dj63Vh7UHEqS8OOZa7)
 
-#Verifying the successful configuration
+# Verifying the successful configuration
 After configuring all the devices, you may check the iptables or route tables on all the devices
 to see if they are just as you expected!
 
