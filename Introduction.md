@@ -30,7 +30,7 @@ A description of our system using these elements, can be found [here](https://gi
 ## Publications
 
 If you use this work in an academic/research context, please cite the following publication(s):
-* I. Sa, M. Kamel, R. Khanna, M. Popovic, J. Nieto and R. Siegwart, **"Dynamic System Identification, and Control for a cost effective open-source VTOL MAV"**, 2017. ([PDF](https://arxiv.org/abs/1701.08623))
+* I. Sa, M. Kamel, R. Khanna, M. Popovic, J. Nieto and R. Siegwart, **"Dynamic System Identification, and Control for a cost-effective open-source VTOL MAV"**, 2017, Field of Service Robotics. ([PDF](https://arxiv.org/abs/1701.08623))
 
 ```bibtex
 @ARTICLE{2017M100Ctrl,
@@ -42,6 +42,16 @@ If you use this work in an academic/research context, please cite the following 
           keywords = {Computer Science - Robotics},
           year = 2017,
           month = Jan
+}
+```
+
+* I. Sa, M. Kamel, M. Burri, M. Bloesch, R. Khanna, M. Popovic, J. Nieto, and R. Siegwart, **"Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone"**, 2017, IEEE Robotics & Automation Magazine. ([PDF](https://arxiv.org/abs/1708.06652))
+```bibtex
+@article{sa2017build,
+  title={Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone},
+  author={Sa, Inkyu and Kamel, Mina and Burri, Michael and Bloesch, Michael and Khanna, Raghav and Popovic, Marija and Nieto, Juan and Siegwart, Roland},
+  journal={arXiv preprint arXiv:1708.06652},
+  year={2017}
 }
 ```
 
