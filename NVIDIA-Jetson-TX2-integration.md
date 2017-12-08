@@ -17,7 +17,7 @@ The part ID below counts from [part lists](https://github.com/ethz-asl/mav_dji_r
 
 <sup>1</sup> Note that the price excludes VAT that varies depending on countries.
 
-# Hardware integration (will be updated)
+# Hardware integration
 ![Tx2 housing parts](http://drive.google.com/uc?export=view&id=1cu-BM8nL-KhDgBD-WaKJ-poyTP_1b7IP)
 The housing parts in the description can be printed. The parts above was printed by an Ultimaker 2+ with PLA.
 ![Bottom threaded inserts](http://drive.google.com/uc?export=view&id=10xzWFO08Ovj06MvYwfWQ1LjKCjjvIo8U)
@@ -248,4 +248,4 @@ the file /etc/hosts, in case that your router doesn't broadcast the hostnames.
 ![](http://drive.google.com/uc?export=view&id=1UeSJu9-lXeja3Ae4HbJdjcXd1mabH1cT)
 
 # Acknowledgement
-We would like to thank Jaeyoung-Lim from ETH-ASL in providing 3D cad models of NVIDIA Jetson2 housing.
+We would like to thank Jaeyoung-Lim from ETH-ASL in providing 3D cad models of NVIDIA Jetson2 housing and Qixuan Zhang for testing/documenting Multi-device network setup.
