@@ -1,5 +1,15 @@
 In this page, we can find information on
 
+* [parts list](#parts-list)
+
+* [hardware integration](#hardware-integration)
+
+* [Multi-device network setup](#multi-device-network-setup)
+
+* [hardware integration](#hardware-integration)
+
+
+
 # Parts list
 This page documents the parts required to integrate NVIDIA Jetson Tx2 on the VI-drone.
 The part ID below counts from [part lists](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List) to avoid possible confusions.
@@ -35,7 +45,7 @@ Fasten the SMA connectors using washers
 Use the 3D printed fastener to fix the Jetson assembly to the quadrotor
 ![Tx2 power consumption](http://drive.google.com/uc?export=view&id=1ADvzgBY3l2ZwJnPDWFbEJX-taD2DF3Ix)
 
-# Software integration via ROS (wired-Ethernet)
+# Multi-device network setup
 This tutorial records the basic way to setup the multi-device ROS network, which allows you to control all nodes with the node-manager from the host laptop.
 ![](http://drive.google.com/uc?export=view&id=1Ozy9qJEN3KhAxdxavX18g7oygWaC5YlJ)
 As shown in the above figure, the network should be configured:
@@ -46,8 +56,6 @@ system;
 wlan0;
 * the Jetson TX2 board (Device (3)) is connected to the UP board (2)'s eth0 interface via
 Ethernet cable (LAN);
-
-[create an anchor](#anchors-in-markdown)
 
 
 To use the node-manager on the host laptop (1) controlling all nodes from all the three
