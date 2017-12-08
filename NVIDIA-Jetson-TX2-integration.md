@@ -95,8 +95,11 @@ On the UP Device (2), you may want to use one ethernet interface eth0 and one wi
 wlan1! wlan1 is used to connect to the router network, while eth0 shares the wifi via a LAN
 network {ethernet cable with Device (3)}. Basically, you may follow the links below on how to
 setup such a sharing network and configure the gateway between wlan1 and eth0 interfaces.
+
 [Useful link1](https://askubuntu.com/questions/359856/share-wireless-internet-connection-throughethernet)
+
 [Useful link2](https://help.ubuntu.com/community/Internet/ConnectionSharing)
+
 There are several important things to be noted.
 1. Enable the net.ipv4.ip_forward by setting the corresponding parameter to 1 in the system
 configuration file /etc/sysctl.conf.
