@@ -1,3 +1,4 @@
+### Publications
 If our work helps your works in an academic/research context, please cite the following publication(s):
 * I. Sa, M. Kamel, R. Khanna, M. Popovic, J. Nieto and R. Siegwart, **"Dynamic System Identification, and Control for a cost-effective open-source VTOL MAV"**, 2017, Field of Service Robotics. ([PDF](https://arxiv.org/abs/1701.08623))
 
