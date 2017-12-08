@@ -12,10 +12,9 @@ Using our tools, researchers can perform their own system identification without
 
 Moreover, this package provides a camera and multi-IMU calibration (intrinsic and extrinsic) example using a commercial VI-sensor and MAV. Visual-odometry estimates making use of the calibration validate that our calibration is precise and correct.
 
-We wish to hear about your feedback in order to improve this project and fix some possible bugs. Please let us know about your developments! - from the [Flourish](flourish-project.eu/) and MAV team at ETH ASL.
+We wish to hear your feedback in order to improve this project and fix some possible bugs. Please let us know about your developments! - from the [Flourish](flourish-project.eu/) and MAV team at ETH ASL.
 
 ***
 
 Use the sidebar on the right to navigate through the Wiki.
-
-<p align="center"><img src="https://s21.postimg.org/j0yoo6v07/m_crop.png" width="800" /></p>
+![](https://s21.postimg.org/j0yoo6v07/m_crop.png)
