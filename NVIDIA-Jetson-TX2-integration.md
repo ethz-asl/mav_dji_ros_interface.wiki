@@ -126,7 +126,7 @@ Check your iptables with the following commands in the terminal:
 $ sudo iptables -L
 '''
 
-![](http://drive.google.com/uc?export=view&id=1Y0ZulX8EoX7EC4HwUV_w2SAvgblq87W7)
+![](http://drive.google.com/uc?export=view&id=1E7_ffSYhh3O6Cu7_DouH89OADnaYS93H)
 3. Save your modified iptable to a iptable rule file .rules or .save.
 '''
 $ sudo iptables-save > /etc/iptables/rules.v4
@@ -147,11 +147,11 @@ Check your route table with the following commands in the terminal:
 '''
 $ route -n
 '''
-![](http://drive.google.com/uc?export=view&id=1E7_ffSYhh3O6Cu7_DouH89OADnaYS93H)
+![](http://drive.google.com/uc?export=view&id=1ozwA_llKgyBv8WCWGQvloGkJpjndys14)
 
 # On the Jetson TX2 Device(3)
 Here just a LAN network connection should be connected via your eth0 interface.
-![](http://drive.google.com/uc?export=view&id=1ozwA_llKgyBv8WCWGQvloGkJpjndys14)
+![](http://drive.google.com/uc?export=view&id=10krGA1CvBd9CjeBUY0HE8KYb3CvSEkPF)
 Add the multicasting to your route table for using node_manager as you did for previous two
 devices. In the terminal, input the following command:
 '''
@@ -161,7 +161,7 @@ Check your route table with the following commands in the terminal:
 '''
 $ route -n
 '''
-![](http://drive.google.com/uc?export=view&id=10krGA1CvBd9CjeBUY0HE8KYb3CvSEkPF)
+![](http://drive.google.com/uc?export=view&id=1WEx8wFfP85n2p2dj63Vh7UHEqS8OOZa7)
 
 #Verifying the successful configuration
 After configuring all the devices, you may check the iptables or route tables on all the devices
@@ -239,13 +239,13 @@ When the files open, set the new hostname:
 
 Without restarting your machine/re-login, just run the command below to restart
 hostname service to apply changes (otherwise just reboot your machine):
-'''
+```
 $ systemctl restart systemd-logind.service
-'''
+```
 P.S. Add the corresponding IP addresses and hostnames of other devices in your network in
 the file /etc/hosts, in case that your router doesn't broadcast the hostnames.
 
-![](http://drive.google.com/uc?export=view&id=1WEx8wFfP85n2p2dj63Vh7UHEqS8OOZa7)
+![](http://drive.google.com/uc?export=view&id=1UeSJu9-lXeja3Ae4HbJdjcXd1mabH1cT)
 
 # Acknowledgement
 We would like to thank Jaeyoung-Lim from ETH-ASL in providing 3D cad models of NVIDIA Jetson2 housing.
