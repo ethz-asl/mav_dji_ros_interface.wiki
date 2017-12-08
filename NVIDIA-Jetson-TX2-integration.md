@@ -66,9 +66,9 @@ www.google.com):
 Add one more static route path for your Device (3) with the IP address in the other network
 domain, which allows you to find the Device (3) via the intermediate Device (2). In the terminal,
 you may do this with the following command:
-'''
+```
 $ sudo ip route add 10.42.0.97 via 10.10.10.126 dev wlan0
-'''
+```
 "10.42.0.97" is the IP address (LAN domain) of the eth0 interface of Device (3), while
 "10.10.10.126" is the IP address of the wlan1 interface of Device (2), which may serve as a
 Ubuntu router. "wlan0" is the network interface of your Host laptop (1).
@@ -78,14 +78,14 @@ Ubuntu router. "wlan0" is the network interface of your Host laptop (1).
 Add the multicasting to your route table for using node_manager. In the terminal, input the
 following command (wlan0 should be adjusted to the network interface you will be using on
 your host computer):
-'''
+```
 $ sudo route add -net 224.0.0.0 netmask 240.0.0.0 wlan0
-'''
+```
 After the configuration, your route table should be as the following figures.
 Check your route table with the following commands in the terminal:
-'''
+```
 $ route -n
-'''
+```
 ![](http://drive.google.com/uc?export=view&id=1t39UusRpcPmEVKJ_2M9WIBmXYlzsfYdc)
 
 # On the Up board(2), or Intel Nuc
@@ -95,58 +95,58 @@ On the UP Device (2), you may want to use one ethernet interface eth0 and one wi
 wlan1! wlan1 is used to connect to the router network, while eth0 shares the wifi via a LAN
 network {ethernet cable with Device (3)}. Basically, you may follow the links below on how to
 setup such a sharing network and configure the gateway between wlan1 and eth0 interfaces.
-[https://askubuntu.com/questions/359856/share-wireless-internet-connection-throughethernet](Useful link1)
-[https://help.ubuntu.com/community/Internet/ConnectionSharing](Useful link2)
+[Useful link1](https://askubuntu.com/questions/359856/share-wireless-internet-connection-throughethernet)
+[Useful link2](https://help.ubuntu.com/community/Internet/ConnectionSharing)
 There are several important things to be noted.
 1. Enable the net.ipv4.ip_forward by setting the corresponding parameter to 1 in the system
 configuration file /etc/sysctl.conf.
-'''
+```
 $ sudo vi /etc/sysctl.conf
-'''
+```
 Set the line to
-'''
+```
 net.ipv4.ip_forward=1
-'''
+```
 Apply the change without rebooting your machine:
-'''
+```
 $ sudo sysctl -p
-'''
+```
 2. Remove all the entries with "Reject" in the iptable chain FORWARD to remove the icmp
 firewall:
-'''
+```
 $ sudo iptables -L --line-number
-'''
+```
 ![](http://drive.google.com/uc?export=view&id=1Y0ZulX8EoX7EC4HwUV_w2SAvgblq87W7)
-'''
+```
 $ sudo iptables -D FORWARD 5
 $ sudo iptables -D FORWARD 4
-'''
+```
 Check your iptables with the following commands in the terminal:
-'''
+```
 $ sudo iptables -L
-'''
+```
 
 ![](http://drive.google.com/uc?export=view&id=1E7_ffSYhh3O6Cu7_DouH89OADnaYS93H)
 3. Save your modified iptable to a iptable rule file .rules or .save.
-'''
+```
 $ sudo iptables-save > /etc/iptables/rules.v4
-'''
+```
 4. Load the saved iptable before you want to use it:
-'''
+```
 $ sudo iptables-restore < /etc/iptables/rules.v4
-'''
+```
 You may try with other tools to manage your iptables.
 
 5. (Question: which interface should be used?) Add the multicasting to your route table for
 using node_manager as you do for Device (1). In the terminal, input the following
 command:
-'''
+```
 $ sudo route add -net 224.0.0.0 netmask 240.0.0.0 eth0
-'''
+```
 Check your route table with the following commands in the terminal:
-'''
+```
 $ route -n
-'''
+```
 ![](http://drive.google.com/uc?export=view&id=1ozwA_llKgyBv8WCWGQvloGkJpjndys14)
 
 # On the Jetson TX2 Device(3)
@@ -154,13 +154,13 @@ Here just a LAN network connection should be connected via your eth0 interface.
 ![](http://drive.google.com/uc?export=view&id=10krGA1CvBd9CjeBUY0HE8KYb3CvSEkPF)
 Add the multicasting to your route table for using node_manager as you did for previous two
 devices. In the terminal, input the following command:
-'''
+```
 $ sudo route add -net 224.0.0.0 netmask 240.0.0.0 eth0
-'''
+```
 Check your route table with the following commands in the terminal:
-'''
+```
 $ route -n
-'''
+```
 ![](http://drive.google.com/uc?export=view&id=1WEx8wFfP85n2p2dj63Vh7UHEqS8OOZa7)
 
 #Verifying the successful configuration
@@ -173,11 +173,11 @@ congratulations! Your ROS network should be ready!
 # Save your iptable {on UP board Device (2)} and load it by default on startup, (still not working)
 Method 1:
 Adding the commands to the file /etc/rc.local.
-'''
+```
 $ sudo vim /etc/rc.local
-'''
+```
 Just edit the file and put some stuff like below.
-'''
+```
 #!/bin/sh -e
 #
 # rc.local
@@ -196,45 +196,45 @@ iptables-restore < /etc/iptables/rules.v4
 # (for node manager and should be added on every device)
 route add -net 224.0.0.0 netmask 240.0.0.0 dev wlan0
 exit 0
-'''
+```
 Method 2:
 1. save your iptable to a local file
-'''
+```
 $ sudo iptables-save > /etc/iptables.rules
-'''
+```
 2. In the file /etc/network/if-pre-up.d/iptables, write:
-'''
+```
 #!/bin/sh
 iptables-restore < /etc/iptables.rules
 exit 0
-'''
+```
 3. Then, in the file /etc/network/if-post-down.d/iptables, write:
-'''
+```
 #!/bin/sh
 iptables-save -c > /etc/iptables.rules
 if [ -f /etc/iptables.rules ]; then
 iptables-restore < /etc/iptables.rules
 fi
 exit 0
-'''
+```
 4. Finally, give executable permission to the scripts:
-'''
+```
 $ sudo chmod +x /etc/network/if-post-down.d/iptables
 $ sudo chmod +x /etc/network/if-pre-up.d/iptables
-'''
+```
 
 # How to setup the devices' hostnames and add them in the router admin tools
 1. To change your hostname temporarily and it will work until you reboot the machine: In terminal / command console, run the command:
-'''
+```
 $ sudo hostname NEW_NAME_HERE
-'''
+```
 2. To permanently change your device's hostname, you may edit in the files “/etc/hostname”
 and “/etc/hosts”. Open terminal and run command (or use whatever text editor with sudo):
-'''
+```
 $ sudo gedit /etc/hostname /etc/hosts
-'''
+```
 When the files open, set the new hostname:
-* /etc/hostname is a simple one line file, change the name to the hostname you want.
+* /etc/hostname is a simple one-line file, change the name to the hostname you want.
 * /etc/hosts maps IP addresses to host names, change the name in the second line and make it SAME to the name in /etc/hostname.
 
 Without restarting your machine/re-login, just run the command below to restart
