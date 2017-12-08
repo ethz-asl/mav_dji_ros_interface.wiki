@@ -1,3 +1,5 @@
+In this page, we can find information on
+
 # Parts list
 This page documents the parts required to integrate NVIDIA Jetson Tx2 on the VI-drone.
 The part ID below counts from [part lists](https://github.com/ethz-asl/mav_dji_ros_interface/wiki/Parts-List) to avoid possible confusions.
@@ -44,6 +46,9 @@ system;
 wlan0;
 * the Jetson TX2 board (Device (3)) is connected to the UP board (2)'s eth0 interface via
 Ethernet cable (LAN);
+
+[create an anchor](#anchors-in-markdown)
+
 
 To use the node-manager on the host laptop (1) controlling all nodes from all the three
 devices, full access to bi-directional connection between each two devices is required. Since
