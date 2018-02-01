@@ -11,7 +11,7 @@ This page documents all the parts required to follow our tutorial to build your 
 | 7         | Antenna socket                |    2 | RP-SMA female to MHF4 MHF 4 plug right angle 0.81mm Coax Pigtail cable IPX IPEX | [webpage](http://www.ebay.com/itm/181799534242) | 1.88 |
 | 8         | Vibration absorber (dampers)  |    8 | right-aligned | [webpage](https://hobbyking.com/en_us/vibration-damping-ball-65g-bag-of-8.html?___store=en_us) | 1.18 |
 | 9         | ZR-300 mount                  |    1 | Home-brewed ([drone mount](http://a360.co/2pL3Npm), [sensor mount](http://a360.co/2qJ8pcK)) |  | N/A |
-| 10        | NUC case (inc. mount)         |    1 | [Home-brewed](http://a360.co/2pQR4Ry) - case body, top lid, and reset button |  | N/A |
+| 10        | NUC case (inc. mount)         |    1 | [Home-brewed](http://a360.co/2pQR4Ry) - case body, [top lid](http://a360.co/2BKH2Eh), and [reset button](http://a360.co/2nrFKd0) |  | N/A |
 | 11        | FTDI converter (TTL to USB)   |    1 | Explained in [DJI doc](https://developer.dji.com/onboard-sdk/documentation/hardware-setup/index.html) | [webpage](https://www.adafruit.com/product/284) | 14.75 |
 | 12        | UART cable for M100           |    1 | Spare Part No.30 | [webpage](http://www.globe-flight.de/DJI-Matrice-100-M100-UART-Cable-PART30) | 5.47 |
 | 13        | Power regulator for NUC       |    1 | Turnigy Multistar Twin Output 5/10 Amp (6-50V) SBEC For Lipoly | [webpage](https://hobbyking.com/en_us/turnigy-multistar-twin-output-5-10-amp-6-50v-sbec-for-lipoly.html) | 21.06 |
