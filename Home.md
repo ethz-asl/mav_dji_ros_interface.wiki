@@ -23,24 +23,28 @@ If our work helps your works in an academic/research context, please cite the fo
 * I. Sa, M. Kamel, R. Khanna, M. Popovic, J. Nieto and R. Siegwart, **"Dynamic System Identification, and Control for a cost-effective open-source VTOL MAV"**, 2017, Field of Service Robotics. ([PDF](https://arxiv.org/abs/1701.08623))
 
 ```bibtex
-@ARTICLE{2017M100Ctrl,
-          author = {{Sa}, I. and {Kamel}, M. and {Khanna}, R. and {Popovic}, M. and {Nieto}, J. {Siegwart}, R.},
-          title = "{Dynamic System Identification, and Control for a cost effective open-source VTOL MAV}",
-          archivePrefix = "arXiv",
-          eprint = {1701.08623},
-          primaryClass = "cs.RO",
-          keywords = {Computer Science - Robotics},
-          year = 2017,
-          month = Jan
+@inproceedings{sa2018dynamic,
+  title={Dynamic System Identification, and Control for a cost-effective and open-source Multi-rotor MAV},
+  author={Sa, Inkyu and Kamel, Mina and Khanna, Raghav and Popovi{\'c}, Marija and Nieto, Juan and Siegwart, Roland},
+  booktitle={Field and Service Robotics},
+  pages={605--620},
+  year={2018},
+  organization={Springer}
 }
 ```
 
 * I. Sa, M. Kamel, M. Burri, M. Bloesch, R. Khanna, M. Popovic, J. Nieto, and R. Siegwart, **"Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone"**, 2017, IEEE Robotics & Automation Magazine. ([PDF](https://arxiv.org/abs/1708.06652))
 ```bibtex
-@article{sa2017build,
-  title={Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone},
-  author={Sa, Inkyu and Kamel, Mina and Burri, Michael and Bloesch, Michael and Khanna, Raghav and Popovic, Marija and Nieto, Juan and Siegwart, Roland},
-  journal={arXiv preprint arXiv:1708.06652},
-  year={2017}
-}
+@ARTICLE{8233182, 
+author={I. Sa and M. Kamel and M. Burri and M. Bloesch and R. Khanna and M. Popovic and J. Nieto and R. Siegwart}, 
+journal={IEEE Robotics Automation Magazine}, 
+title={Build Your Own Visual-Inertial Drone: A Cost-Effective and Open-Source Autonomous Drone}, 
+year={2017}, 
+volume={PP}, 
+number={99}, 
+pages={1-1}, 
+keywords={Aerodynamics;Calibration;Cameras;Documentation;Robot sensing systems;Vehicle dynamics}, 
+doi={10.1109/MRA.2017.2771326}, 
+ISSN={1070-9932}, 
+month={},}
 ```
