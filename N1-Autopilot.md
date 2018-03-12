@@ -21,10 +21,10 @@ After this, log out your computer or reboot to retain the changes.
 
 <p align="center"><img src="http://i.imgur.com/yxlkJcV.png" width="600" /></p>
 
-2. You need the "APP ID" and "App key" to run example code. To change this in the SDK configuration, change the "app_id" and "enc_key" to the one obtained below:
+2. You need the "APP ID" and "App key" to run example code. To change this in the SDK configuration, change the "app_id" and "enc_key" to the file below (or another parameter file you want to use in the dji_interface.launch file):
 
 ```
-mav_dji_ros_interface/dji_interface/cfg/raven/dji_interface_params.yaml (or another parameter file you want to use in the dji_interface.launch file)
+mav_dji_ros_interface/dji_interface/cfg/raven/dji_interface_params.yaml 
 ```
 
 3. Try to launch the command: (please check the path of the params file)
