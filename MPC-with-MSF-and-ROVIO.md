@@ -12,21 +12,20 @@ $cp ./disturbance_observer_flourish.yaml ./disturbance_observer_yourMavName.yaml
 2. Run all the ROS nodes:
 
 ```
-$roslaunch dji_sdk Onboard_exp_with_zr300_rw_indoor_falcon2.launch
+$roslaunch mav_dji_ros_interface raven_indoor_rovio_nMPC_trj_realsense.launch
 ```
 
 You can open the [node_manager](http://wiki.ros.org/node_manager_fkie) to check that everything is running as expected, as shown below. Please check that all ROS nodes are identical to yours and running (green circles). From here, you can echo the messages associated with each node.
 
 <p align="center"><img src="http://i.imgur.com/i3f8NyQ.png" width="800" /></p>
 
-3. We provide an MSF configuration file describing measurement noise, measurement delay, and sensor extrinsic configurations (e.g., the transformation between the autopilot IMU and the VI-sensor). This file can be found in ``dji_onboard_sdk_ros/dji_sdk/resources/msf_parameters_vision_realsense-2017-02-26.yaml``. Re-calibration is not necessary as long as sensor configurations remain the same. If you perform your own MSF calibration, please follow the instructions from [Kalibr](https://github.com/ethz-asl/kalibr). **TODO:Update this.**
+3. We provide an MSF configuration file describing measurement noise, measurement delay, and sensor extrinsic configurations (e.g., the transformation between the autopilot IMU and the VI-sensor). This file can be found in ``mav_dji_ros_interface/dji_interface/cfg/raven/msf_parameters_raven_realsense-2017-05-11-18-42-09.yaml``. Re-calibration is not necessary as long as sensor configurations remain the same. If you perform your own MSF calibration, please follow the instructions from [Kalibr](https://github.com/ethz-asl/kalibr).
 
 MSF can then be initialized by call ROS service with the following command.
 Open a terminal on a ground computer.
 ```
 rosservice call /yourMavName/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0
 ```
-or add the following command in dji_sdk Onboard_exp_with_zr300_rw_indoor_falcon2.launch file (line 22). 
 
 ```
 <node pkg="rosservice" type="rosservice" name="initializer" args="call --wait /yourMavName/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0"/>
