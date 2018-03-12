@@ -24,13 +24,13 @@ After this, log out your computer or reboot to retain the changes.
 2. You need the "APP ID" and "App key" to run example code. To change this in the SDK configuration, change the "app_id" and "enc_key" to the one obtained below:
 
 ```
-$rosed dji_sdk sdk_nuc.launch
+mav_dji_ros_interface/dji_interface/cfg/raven/dji_interface_params.yaml (or another parameter file you want to use in the dji_interface.launch file)
 ```
 
-3. Try to launch the command:
+3. Try to launch the command: (please check the path of the params file)
 
 ```
-$roslaunch dji_sdk sdk_nuc.launch
+$roslaunch mav_dji_ros_interface dji_interface.launch
 ```
 
 If you encounter the message ``STATUS activateCallback,line 625: New device, please link DJIGO to your remote controller and try again``, you need to link [DJIGO](http://www.dji.com/goapp) (mobile app allowing you to see the gimbal view or control the drone). After this, you should be able to see IMU information as shown below:
