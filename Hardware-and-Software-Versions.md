@@ -72,11 +72,16 @@ You can check the $SHA and the difference introduced in each commit by issuing c
     * branch: master
     * SHA: 6ca773ee40270d3b999d3197abc750bfb23cdb7a
 
-* Realsense ROS Wrapper 
-    * git repo: https://github.com/ethz-asl/realsense
-    * branch: fix_image_drops
-    * SHA: daea534c4f161f0674783924c0a8e347b863b019
+* Realsense ROS Wrapper (experimental)
+    * git repo: https://github.com/inkyusa/realsense_ros_simple
+    * branch: master
+    * SHA: 0aa1fc7748516e9eed061bfc8a21c5eb9ef742d6
     * Note that this is a ROS wrapper that calls librealsense APIs. You need to install librealsense (Version: 1.12.1-1trusty-20170329-171250-0700) with 
     * ```$sudo apt-get install ros-indigo-librealsense```
 
+* Zurich Eye dependencies
+    * git repo: https://github.com/inkyusa/ze_deps
+    * branch: master
+    * SHA: deb891f6356fd506f4b9b341a799d43328e28619
+    * You can also find the dependent packages from https://github.com/zurich-eye
 
