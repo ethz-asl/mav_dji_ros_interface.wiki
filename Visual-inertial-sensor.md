@@ -10,4 +10,6 @@ You could build your own VI sensor as instructed [here](http://grauonline.de/wor
 
 ![Homebrew VI sensor](https://drive.google.com/uc?export=view&id=1-bp3hpThzrgCkiH9KHaRNwvmPbILiASH)
 
-Note that we haven't tested these sensors with our full stacks. However, it is proven that these sensors work properly with [ROVIO](https://github.com/ethz-asl/rovio) which is our main VI-odometry. It is therefore likely to work fine with our packages. We are looking forward to hearing about your experiences and would like to support in case you are trying to use another VI-sensor.  
+Note that we haven't tested these sensors with our full stacks. However, it is proven that these sensors work properly with [ROVIO](https://github.com/ethz-asl/rovio) which is our main VI-odometry. It is therefore likely to work fine with our packages. We are looking forward to hearing about your experiences and would like to support in case you are trying to use another VI-sensor.
+## Update!
+We have a nice tutorial page for building your own [VI-sensor](https://github.com/ethz-asl/mav_tools_public/wiki/Visual-Inertial-Sensors).
