@@ -12,4 +12,5 @@ You could build your own VI sensor as instructed [here](http://grauonline.de/wor
 
 Note that we haven't tested these sensors with our full stacks. However, it is proven that these sensors work properly with [ROVIO](https://github.com/ethz-asl/rovio) which is our main VI-odometry. It is therefore likely to work fine with our packages. We are looking forward to hearing about your experiences and would like to support in case you are trying to use another VI-sensor.
 ## Update!
-We have a nice tutorial page for building your own [VI-sensor](https://github.com/ethz-asl/mav_tools_public/wiki/Visual-Inertial-Sensors).
+* We have a nice tutorial page for building your own [VI-sensor](https://github.com/ethz-asl/mav_tools_public/wiki/Visual-Inertial-Sensors).
+* Recently (as of May/2019), Intel released a new VI-sensor named T265 that embedded Vision Processing Unit (VPU) so that the camera is able to directly output odometry as ROS odom message! More detail about this $199 camera, please have a look here [T265](https://www.intelrealsense.com/tracking-camera-t265/?utm_source=idz_website&utm_medium=banner&utm_campaign=day-to-day&utm_content=learn-more_button&_ga=2.74390162.1238990198.1557832002-387955130.1557832002)
